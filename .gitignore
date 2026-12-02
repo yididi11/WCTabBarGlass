@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/Makefile
+!/control
+!/Tweak.x
+!/Artwork.S
+!/Artwork/
+!/Artwork/Rim.png
+!/WCGAboutSection.[hm]
+!/WCGSupportPanel.[hm]
+!/WCGWechatRewardCode.h
+!/WCTabBarGlass.plist
+
+!/README.md
+!/LICENSE
